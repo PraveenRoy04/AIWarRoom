@@ -235,3 +235,9 @@ re-check them in Google AI Studio.
   links to a CDN again.
 - **No Monte Carlo, no background workers, no multi-org admin, no email or push
   notifications.**
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE), for both the code and the self-learning guide. Free to use, study and modify for learning, teaching and other non-commercial purposes. Commercial use is not allowed without permission. Bundled third-party assets keep their own licenses: the fonts are under the SIL Open Font License, and Three.js is under the MIT License.
+
+Made by [Praveen Roy](https://github.com/PraveenRoy04).
